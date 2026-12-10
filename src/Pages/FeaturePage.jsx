@@ -13,7 +13,7 @@ function FeaturePage() {
          Discover how our offerings can enhance your experience and meet your specific needs."
        />
        <Features />
-        
+        <Faq/>
     </>
   )
 }

@@ -1,7 +1,7 @@
 import React from 'react'
 import BreadCrum from '../Component/BreadCrum'
 
-function Shop() {
+function ShopPage() {
   return (
     <>
     
@@ -16,4 +16,4 @@ function Shop() {
   )
 }
 
-export default Shop
+export default ShopPage

@@ -1,5 +1,6 @@
 import React from 'react'
 import BreadCrum from '../Component/BreadCrum'
+import Contact from '../Component/Contact'
 
 function ContactUs() {
   return (
@@ -11,7 +12,7 @@ function ContactUs() {
            Our dedicated team is here to assist you and provide the support you need. We look forward to hearing from you and 
            will respond promptly to ensure your satisfaction."
       />
-
+    <Contact/>
     </>
   )
 }

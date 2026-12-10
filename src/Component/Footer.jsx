@@ -3,46 +3,46 @@ import React from 'react'
 function Footer() {
   return (
     <>
-       <footer id="footer" class="footer-16 footer position-relative">
+       <footer id="footer" className="footer-16 footer position-relative">
 
-    <div class="container">
+    <div className="container">
 
-      <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
-        <div class="row align-items-start">
+      <div className="footer-main" data-aos="fade-up" data-aos-delay="100">
+        <div className="row align-items-start">
 
-          <div class="col-lg-5">
-            <div class="brand-section">
-              <a href="index.html" class="logo d-flex align-items-center mb-4">
-                <span class="sitename">Clinic</span>
+          <div className="col-lg-5">
+            <div className="brand-section">
+              <a href="index.html" className="logo d-flex align-items-center mb-4">
+                <span className="sitename">Clinic</span>
               </a>
-              <p class="brand-description">Crafting exceptional digital experiences through thoughtful design and
+              <p className="brand-description">Crafting exceptional digital experiences through thoughtful design and
                 innovative solutions that elevate your brand presence.</p>
 
-              <div class="contact-info mt-5">
-                <div class="contact-item">
-                  <i class="bi bi-geo-alt"></i>
+              <div className="contact-info mt-5">
+                <div className="contact-item">
+                  <i className="bi bi-geo-alt"></i>
                   <span>123 Creative Boulevard, Design District, NY 10012</span>
                 </div>
-                <div class="contact-item">
-                  <i class="bi bi-telephone"></i>
+                <div className="contact-item">
+                  <i className="bi bi-telephone"></i>
                   <span>+1 (555) 987-6543</span>
                 </div>
-                <div class="contact-item">
-                  <i class="bi bi-envelope"></i>
+                <div className="contact-item">
+                  <i className="bi bi-envelope"></i>
                   <span>hello@designstudio.com</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="col-lg-7">
-            <div class="footer-nav-wrapper">
-              <div class="row">
+          <div className="col-lg-7">
+            <div className="footer-nav-wrapper">
+              <div className="row">
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
+                <div className="col-6 col-lg-3">
+                  <div className="nav-column">
                     <h6>Studio</h6>
-                    <nav class="footer-nav">
+                    <nav className="footer-nav">
                       <a href="#!">Our Story</a>
                       <a href="#!">Design Process</a>
                       <a href="#!">Portfolio</a>
@@ -52,10 +52,10 @@ function Footer() {
                   </div>
                 </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
+                <div className="col-6 col-lg-3">
+                  <div className="nav-column">
                     <h6>Services</h6>
-                    <nav class="footer-nav">
+                    <nav className="footer-nav">
                       <a href="#!">Brand Identity</a>
                       <a href="#!">Web Design</a>
                       <a href="#!">Mobile Apps</a>
@@ -65,10 +65,10 @@ function Footer() {
                   </div>
                 </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
+                <div className="col-6 col-lg-3">
+                  <div className="nav-column">
                     <h6>Resources</h6>
-                    <nav class="footer-nav">
+                    <nav className="footer-nav">
                       <a href="#!">Design Blog</a>
                       <a href="#!">Style Guide</a>
                       <a href="#!">Free Assets</a>
@@ -78,10 +78,10 @@ function Footer() {
                   </div>
                 </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
+                <div className="col-6 col-lg-3">
+                  <div className="nav-column">
                     <h6>Connect</h6>
-                    <nav class="footer-nav">
+                    <nav className="footer-nav">
                       <a href="#!">Start Project</a>
                       <a href="#!">Schedule Call</a>
                       <a href="#!">Join Newsletter</a>
@@ -100,23 +100,23 @@ function Footer() {
 
     </div>
 
-    <div class="footer-bottom">
-      <div class="container">
-        <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
-          <div class="row align-items-center">
+    <div className="footer-bottom">
+      <div className="container">
+        <div className="bottom-content" data-aos="fade-up" data-aos-delay="300">
+          <div className="row align-items-center">
 
-            <div class="col-lg-6">
-              <div class="copyright">
-                <p>© <span class="sitename">Clinic</span>. All rights reserved.</p>
+            <div className="col-lg-6">
+              <div className="copyright">
+                <p>© <span className="sitename">Clinic</span>. All rights reserved.</p>
               </div>
             </div>
 
-            <div class="col-lg-6">
-              <div class="legal-links">
+            <div className="col-lg-6">
+              <div className="legal-links">
                 <a href="#!">Privacy Policy</a>
                 <a href="#!">Terms of Service</a>
                 <a href="#!">Cookie Policy</a>
-                <div class="credits">
+                <div className="credits">
                   
                   Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
                 </div>

@@ -1,5 +1,10 @@
 import React from 'react'
 import BreadCrum from '../Component/BreadCrum'
+import About from '../Component/About'
+import Features from '../Component/Features'
+import TestiMonial from '../Component/TestiMonial'
+import Faq from '../Component/Faq'
+
 
 
 function AboutPage() {
@@ -13,7 +18,10 @@ function AboutPage() {
               Thank you for choosing us as your preferred online shopping destination."
         />
 
-
+    <About/>
+    <Features/>
+    <TestiMonial/>
+    <Faq/>
     </>
   )
 }

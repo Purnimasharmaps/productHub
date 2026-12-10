@@ -3,8 +3,7 @@ import React from 'react'
 function Contact() {
   return (
     <>
-       
-
+      
     <section id="contact" class="contact section">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
